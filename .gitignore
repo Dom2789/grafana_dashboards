@@ -5,3 +5,4 @@ influx.env
 
 # OS
 .DS_Store
+.idea
